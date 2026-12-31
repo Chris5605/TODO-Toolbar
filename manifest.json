@@ -1,6 +1,13 @@
 {
   "manifest_version": 3,
   "name": "TODO Toolbar",
-  "version": "1.0.0",
-  "description": ""
+  "version": "0.1.0",
+  "description": "Add, view, and complete TODO items.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "TODO Toolbar",
+    "default_popup": "index.html"
+  }
 }
